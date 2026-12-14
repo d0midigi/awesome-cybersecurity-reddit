@@ -4,13 +4,10 @@
 <p><img src="https://github.com/d0midigi/awesome-cybersecurity-subreddits/blob/main/reddit-glitch.png?raw=true" alt="Awesome Cybersecurity Reddit Communities" width="745" height="550" /></p><br />
 <p>			Just another GitHub-inspired Awesome list - a curated collection of cybersecurity-oriented subreddits, tools, and essential links.</p>
 
-      	<div class="panel-wrapper">
-				<div class="panel-head" style="background-color: #00ccdd"> 📌 <b>Note:</b>
-				</div>
-            <div class="panel-body">
-					The resources provided are meant for your convenience and are not ranked in order of improvement. Also, while there are numerous subreddits available, the selection focuses on the most active and participatory communities on Reddit. All listed communities have been verified as active and functional thereby guiding you to efficient discussions.
-				</div>
-			</div>
+      	📌 <p><b>Note:</b></p>
+            <p>
+					The resources provided are meant for your convenience and are not ranked in order of improvement. Also, while there are numerous subreddits available, the selection focuses on the most active and participatory communities on Reddit. All listed communities have been verified as active and functional thereby guiding you to efficient discussions.</p>
+			
      
 <hr />
 <h2><span style="color: #fe0942;"> Contribute</span></h2>
