@@ -2,11 +2,9 @@
 <h1>Awesome Cybersecurity Subreddits</h1>
 <p><a href="https://github.com/sindresorhus/awesome" target="_blank" rel="noopener noreferrer"> <img src="https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" alt="Awesome" /> </a></p>
 <p><img src="https://github.com/d0midigi/awesome-cybersecurity-subreddits/blob/main/reddit-glitch.png?raw=true" alt="Awesome Cybersecurity Reddit Communities" width="745" height="550" /></p><br />
-<p>			Just another GitHub-inspired Awesome list - a curated collection of cybersecurity-oriented subreddits, tools, and essential links.</p>
-
-      	📌 <p><b>Note:</b></p>
-            <p>
-					The resources provided are meant for your convenience and are not ranked in order of improvement. Also, while there are numerous subreddits available, the selection focuses on the most active and participatory communities on Reddit. All listed communities have been verified as active and functional thereby guiding you to efficient discussions.</p>
+<p>			Just another GitHub-inspired Awesome list - a curated collection of cybersecurity-oriented subreddits, tools, and essential links.</p><p>📌 <b>Note:</b><br />
+<p>The resources provided are meant for your convenience and are not ranked in order of improvement. Also, while there are numerous subreddits available, the selection focuses on the most active and participatory communities on Reddit. All listed communities have been verified as active and functional thereby guiding you to efficient discussions.</p>
+					
 			
      
 <hr />
